@@ -1,0 +1,183 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    padding: 10px;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: 100%;
+}
+
+aside {
+    box-sizing: border-box;
+}
+
+main {
+    display: block;
+    text-align: left;
+    padding-left: 10px;
+}
+
+.contact-page .form-table {
+    width: 600px;
+    border-collapse: separate; 
+    border-spacing: 2px;
+    border: 3px outset #707070;
+}
+
+.contact-page .form-table th,
+.contact-page .form-table td {
+    border: 3px inset #707070;
+}
+
+.contact-page .form-table th {
+    width: 180px;
+    font-weight: bold;
+    text-align: center;
+}
+
+main form {
+    width: 600px;
+    margin-top: 10px 0 0 0;
+}
+
+input[type="text"], input[type="email"], input[type="number"], textarea {
+    width: 320px; 
+    border: 1px solid #000000;
+    padding: 4px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 150px;
+    resize: none;
+}
+
+footer {
+    width: 100%;
+    height: 100px;
+    display: block;
+    text-align: left;
+    padding: 10px;
+}
+
+/* --- 送信確認画面 (confirm.php) --- */
+body.confirm-page .wrapper {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: stretch;
+    background-color: #fcf1d1;
+}
+
+body.confirm-page header {
+    background-color: #f2c6d2;
+    text-align: center;
+}
+
+body.confirm-page aside {
+    width: 300px;
+    padding: 20px 20px 40px 20px;
+    box-sizing: border-box;
+    border-right: 1px;
+    background-color: #aff9e0;
+}
+
+body.confirm-page ul { 
+    padding-left: 20px;
+    margin-top: 100px;
+}
+
+body.confirm-page main {
+    display: block;
+    text-align: left;
+    background-color: #fcf1d1;
+}
+
+body.confirm-page .form-table {
+    width: 400px;
+    border-collapse: separate; 
+    border-spacing: 2px;
+    border: 3px outset #707070;
+    margin-top: 100px;
+    margin-left: 100px;
+    background-color: transparent !important;
+}
+
+body.confirm-page .form-table th,
+body.confirm-page .form-table td {
+    border: 3px inset #707070;
+    margin: 100px 100px 0 100px;
+    background-color: transparent !important;
+}
+
+body.confirm-page .form-table th {
+    width: 180px;
+    font-weight: bold;
+    text-align: center;
+}
+body.confirm-page .submit-area {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-left: 0;
+}
+
+body.confirm-page footer {
+    width: 100%;
+    height: 100px;
+    background-color: #d3d3d3;  
+}
+
+/* --- 送信完了画面 (send.php) --- */
+.send-page .wrapper {
+    display: block !important;
+}
+
+.send-page main {
+    display: block !important;
+    text-align: left !important;
+    padding: 50px 0 0 50px !important;
+    width: auto !important;
+    margin: 0 !important;
+}
+
+.send-page h1 {
+    text-align: left !important;
+    margin: 0 0 20px 0 !important;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.send-page .send-msg {
+    text-align: left !important;
+    font-weight: normal !important;
+    margin: 0 0 20px 0 !important;
+}
+
+.send-page .submit-area {
+    display: block !important;
+    text-align: left !important;
+    margin: 0 !important;
+}
+
+.send-page .back-link {
+    display: inline-block;
+    text-align: left;
+    text-decoration: underline;
+    color: #0000ff;
+}
+/*update check*/
